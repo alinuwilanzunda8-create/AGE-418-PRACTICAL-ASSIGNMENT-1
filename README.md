@@ -2,7 +2,7 @@
 **Integrated Sentinel-1 and Sentinel-2 Remote Sensing for Assessing Seasonal Cropping Patterns, Vegetation Dynamics, and Climate-Crop Interactions in Kondoa and Bahi Districts, Dodoma Region, Tanzania (2016–2026)**
 
 ## Student Information
-* **Full Name:** NZUNDA ALINUWILA SAIMON
+* **Full Name:** NZUNDA, ALINUWILA SAIMON
 * **Registration Number:** AGE/D/2023/0052
 * **Degree Program:** BSc AGRICULTURAL ENGINEERING
 * **Course:** AGE 418 – Sensors and Controls for Precision Agriculture

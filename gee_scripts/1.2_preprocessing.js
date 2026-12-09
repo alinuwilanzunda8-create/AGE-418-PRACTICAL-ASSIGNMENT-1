@@ -31,7 +31,7 @@ var STEP = 1;                                   // <-- change to 2, 3, ... 9 and
 
 // ============================ SETTINGS ======================================
 var PROJECT = 'calm-producer-516011-v9' ';      // <-- your Earth Engine Cloud project ID
-var NATIONAL_WARDS = 'calm-producer-516011-v9' /assets/tz_wards_2022_gee';
+var NATIONAL_WARDS = 'projects/calm-producer-516011-v9/assets/tz_wards_2022_gee';
 var DRIVE_FOLDER = 'AGE418_1.2_preprocessing';
 var FIG = 'outputs/1.2_preprocessing/figures/';
 var INCLUDE_KONDOA_TOWN_COUNCIL = true;

@@ -15,7 +15,7 @@ var STEP = 1;
 
 // ============================ SETTINGS ======================================
 var PROJECT = 'calm-producer-516011-v9';        // <-- Your Earth Engine Cloud project ID
-var NATIONAL_WARDS = 'calm-producer-516011-v9/assets/tz_wards_2022_gee';
+var NATIONAL_WARDS = 'projects/calm-producer-516011-v9/assets/tz_wards_2022_gee';
 var DRIVE_FOLDER = 'AGE418_1.3_vegetation_indices';
 var START = '2016-01-01';
 var END = '2027-01-01';

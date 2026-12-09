@@ -29,13 +29,13 @@
 var STEP = 1;                                   // <-- change to 2, 3, ... 8 and press Run
 
 // ============================ SETTINGS ======================================
-var PROJECT = 'charged-mission-472408-s7';      // <-- your Earth Engine Cloud project ID
+var PROJECT = 'calm-producer-516011-v9';      // <-- your Earth Engine Cloud project ID
 // National ward layer. Students: keep the instructor's shared path here.
-var NATIONAL_WARDS = 'projects/charged-mission-472408-s7/assets/tz_wards_2022_gee';
+var NATIONAL_WARDS = 'calm-producer-516011-v9/assets/tz_wards_2022_gee';
 var OUTPUT_ASSET   = 'projects/' + PROJECT + '/assets/study_area_wards';
 var DRIVE_FOLDER   = 'AGE418_1.1_study_area';
 var FIG = 'outputs/1.1_study_area/figures/';    // where to save charts and screenshots
-var AUTHOR = 'D. W. Massawe';                   // printed on the maps
+var AUTHOR = 'NZUNDA, ALINUWILA SAIMON';                   // printed on the maps
 var REGION = 'Dodoma';
 var DISTRICT_NAMES = ['Kondoa', 'Bahi'];
 var INCLUDE_KONDOA_TOWN_COUNCIL = true;         // false = Kondoa District Council only
